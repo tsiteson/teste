@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beleza Feminina — Salão Premium</title>
+  <meta name="description" content="Beleza Feminina é o salão de beleza premium para mulheres que se valorizam. Cabelo, unhas, maquiagem e skincare com excelência e sofisticação." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">BF</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <p class="loader-text">Carregando experiência...</p>
+    </div>
+  </div>
+
+  <!-- Header fixo -->
+  <header id="main-header">
+    <div class="header-logo">Beleza Feminina</div>
+    <nav class="header-nav">
+      <a href="#servicos" id="nav-servicos">Serviços</a>
+      <a href="#sobre" id="nav-sobre">Sobre</a>
+      <a href="#precos" id="nav-precos">Preços</a>
+      <a href="#contato" id="nav-contato" class="nav-cta">Agendar</a>
+    </nav>
+  </header>
+
+  <!-- Hero independente 100vh -->
+  <section id="hero">
+    <div class="hero-content align-left">
+      <span class="hero-label">Salão Premium · Est. 2018</span>
+      <h1 class="hero-title">Beleza<br/><em>Feminina</em></h1>
+      <p class="hero-sub">Uma experiência única de cuidado<br/>e sofisticação para você.</p>
+      <a href="#contato" class="btn-primary" id="hero-cta">Agendar Horário</a>
+    </div>
+    <div class="hero-visual">
+      <img src="hero_beauty.png" alt="Beleza Feminina – produtos premium" class="hero-img" id="hero-img" />
+      <div class="hero-float hero-float-1">✦</div>
+      <div class="hero-float hero-float-2">✦</div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>role para baixo</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Scroll Container (sticky sections) -->
+  <div id="scroll-container">
+
+    <!-- Canvas sticky wrap (background imagery) -->
+    <div class="canvas-wrap" id="canvas-wrap">
+      <canvas id="main-canvas"></canvas>
+    </div>
+
+    <!-- Overlay escuro para seção de estatísticas -->
+    <div class="dark-overlay" id="dark-overlay"></div>
+
+    <!-- Marquee 1 -->
+    <div class="marquee-wrap" id="marquee-1">
+      <div class="marquee-track" id="marquee-track-1">
+        <span>Beleza · Elegância · Cuidado · </span>
+        <span>Beleza · Elegância · Cuidado · </span>
+        <span>Beleza · Elegância · Cuidado · </span>
+        <span>Beleza · Elegância · Cuidado · </span>
+      </div>
+    </div>
+
+    <!-- Seção 1: Apresentação -->
+    <div class="scroll-section" id="section-intro"
+         data-enter="0.06" data-leave="0.20" data-animation="slide-right">
+      <div class="section-content align-right">
+        <span class="section-label">Nossa Essência</span>
+        <h2 class="section-title">Arte que<br/>transforma</h2>
+        <p class="section-text">No Beleza Feminina, cada detalhe é pensado para fazer você se sentir única. Nossa equipe de especialistas une técnica e paixão para realçar sua beleza natural.</p>
+      </div>
+    </div>
+
+    <!-- Seção 2: Serviços principais -->
+    <div class="scroll-section" id="section-services"
+         data-enter="0.20" data-leave="0.38" data-animation="fade-up">
+      <div class="section-content align-left">
+        <span class="section-label">Serviços</span>
+        <h2 class="section-title">O que<br/>oferecemos</h2>
+        <ul class="services-list">
+          <li class="service-item"><span class="si-icon">✦</span><span>Cabelo & Coloração</span></li>
+          <li class="service-item"><span class="si-icon">✦</span><span>Nail Art & Manicure</span></li>
+          <li class="service-item"><span class="si-icon">✦</span><span>Maquiagem Profissional</span></li>
+          <li class="service-item"><span class="si-icon">✦</span><span>Skincare & Estética</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Seção 3: Estatísticas (overlay escuro) -->
+    <div class="scroll-section stats-section" id="section-stats"
+         data-enter="0.38" data-leave="0.55" data-animation="scale-up">
+      <div class="section-content stats-content">
+        <span class="section-label label-light">Nossos Números</span>
+        <h2 class="section-title title-light">Confiança<br/>comprovada</h2>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" data-target="5800">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">clientes atendidas</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="8">0</span>
+            <span class="stat-plus">+</span>
+            <span class="stat-label">anos de experiência</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="97">0</span>
+            <span class="stat-plus">%</span>
+            <span class="stat-label">satisfação das clientes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="12">0</span>
+            <span class="stat-plus"></span>
+            <span class="stat-label">especialistas no time</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Marquee 2 -->
+    <div class="marquee-wrap marquee-right" id="marquee-2">
+      <div class="marquee-track" id="marquee-track-2">
+        <span>Premium · Exclusivo · Sofisticado · </span>
+        <span>Premium · Exclusivo · Sofisticado · </span>
+        <span>Premium · Exclusivo · Sofisticado · </span>
+        <span>Premium · Exclusivo · Sofisticado · </span>
+      </div>
+    </div>
+
+    <!-- Seção 4: Diferenciais -->
+    <div class="scroll-section" id="section-diff"
+         data-enter="0.55" data-leave="0.72" data-animation="slide-left">
+      <div class="section-content align-right">
+        <span class="section-label">Por que nos escolher</span>
+        <h2 class="section-title">Experiência<br/>sem igual</h2>
+        <div class="diff-list">
+          <div class="diff-item">
+            <span class="diff-num">01</span>
+            <div>
+              <strong>Produtos Premium</strong>
+              <p>Trabalhamos apenas com as melhores marcas do mercado.</p>
+            </div>
+          </div>
+          <div class="diff-item">
+            <span class="diff-num">02</span>
+            <div>
+              <strong>Profissionais Certificadas</strong>
+              <p>Equipe especializada em tendências nacionais e internacionais.</p>
+            </div>
+          </div>
+          <div class="diff-item">
+            <span class="diff-num">03</span>
+            <div>
+              <strong>Ambiente Exclusivo</strong>
+              <p>Espaço pensado para relaxar e se sentir especial do início ao fim.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção 5: CTA Final persistente -->
+    <div class="scroll-section cta-section" id="section-cta"
+         data-enter="0.78" data-leave="1.0" data-animation="stagger-up" data-persist="true">
+      <div class="section-content align-left">
+        <span class="section-label">Comece hoje</span>
+        <h2 class="section-title cta-title">Agende sua<br/>transformação</h2>
+        <p class="section-text">Entre em contato e reserve seu horário com uma de nossas especialistas. Uma nova versão de você começa aqui.</p>
+        <div class="cta-buttons">
+          <a href="https://wa.me/5511999999999" class="btn-primary" id="cta-whatsapp" target="_blank">WhatsApp</a>
+          <a href="tel:+5511999999999" class="btn-outline" id="cta-phone">Ligar agora</a>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /#scroll-container -->
+
+  <!-- ===================== SEÇÕES DE DETALHES (abaixo do scroll) ===================== -->
+
+  <!-- Seção Cabelo -->
+  <section class="service-detail-section" id="servicos">
+    <div class="service-detail-inner">
+      <div class="service-detail-image">
+        <img src="hair_service.png" alt="Serviços de Cabelo" />
+        <div class="detail-badge">✦ Popular</div>
+      </div>
+      <div class="service-detail-text">
+        <span class="section-label">Serviço 01</span>
+        <h2 class="detail-title">Cabelo &<br/><em>Coloração</em></h2>
+        <p class="detail-desc">Realce sua beleza com cortes modernos, colorações exclusivas e tratamentos regeneradores. Nossa equipe domina as técnicas mais avançadas de colorimetria e cuidados capilares.</p>
+        <div class="price-table">
+          <div class="price-row">
+            <span class="price-name">Corte feminino</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 80</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Corte + escova</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 130</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Coloração completa</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 180</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Mechas / Balayage</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 250</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Hidratação capilar</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 90</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Progressiva / Botox</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 200</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn-primary btn-detail" id="cta-hair">Agendar Cabelo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Unhas -->
+  <section class="service-detail-section section-alt" id="unhas">
+    <div class="service-detail-inner reverse">
+      <div class="service-detail-image">
+        <img src="nails_service.png" alt="Nail Art e Manicure" />
+        <div class="detail-badge detail-badge-right">✦ Destaque</div>
+      </div>
+      <div class="service-detail-text">
+        <span class="section-label">Serviço 02</span>
+        <h2 class="detail-title">Nail Art &<br/><em>Manicure</em></h2>
+        <p class="detail-desc">Suas mãos merecem arte. Do clássico ao ousado, criamos designs únicos com as melhores tintas e técnicas de nail art. Cada detalhe é pensado para você.</p>
+        <div class="price-table">
+          <div class="price-row">
+            <span class="price-name">Manicure simples</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 45</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Pedicure simples</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 55</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Mani + Pedi</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 90</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Gel / Acrílico</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 120</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Nail Art elaborada</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 20 / unha</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Spa dos pés</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 80</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn-primary btn-detail" id="cta-nails">Agendar Unhas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Maquiagem -->
+  <section class="service-detail-section" id="maquiagem">
+    <div class="service-detail-inner">
+      <div class="service-detail-image">
+        <img src="makeup_service.png" alt="Maquiagem Profissional" />
+        <div class="detail-badge">✦ Tendência</div>
+      </div>
+      <div class="service-detail-text">
+        <span class="section-label">Serviço 03</span>
+        <h2 class="detail-title">Maquiagem<br/><em>Profissional</em></h2>
+        <p class="detail-desc">Da make social ao grande evento, nossas maquiadoras profissionais criam looks que realçam seus traços com produtos de longa duração e alta cobertura.</p>
+        <div class="price-table">
+          <div class="price-row">
+            <span class="price-name">Make social / dia</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 120</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Make noite / festa</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 160</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Make noiva</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 350</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Make madrinhas</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 180</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Aula de automaquiagem</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 200</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Design de sobrancelha</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 40</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn-primary btn-detail" id="cta-makeup">Agendar Maquiagem</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Skincare -->
+  <section class="service-detail-section section-alt" id="skincare">
+    <div class="service-detail-inner reverse">
+      <div class="service-detail-image">
+        <img src="skincare_service.png" alt="Skincare e Estética" />
+        <div class="detail-badge detail-badge-right">✦ Relax</div>
+      </div>
+      <div class="service-detail-text">
+        <span class="section-label">Serviço 04</span>
+        <h2 class="detail-title">Skincare &<br/><em>Estética</em></h2>
+        <p class="detail-desc">Cuide da sua pele com tratamentos faciais personalizados, protocolos anti-aging e rotinas de hidratação profunda. Sua pele radiante começa aqui.</p>
+        <div class="price-table">
+          <div class="price-row">
+            <span class="price-name">Limpeza de pele simples</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 130</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Limpeza profunda</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 180</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Hidratação facial</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 150</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Peeling químico</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 200</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Protocolo anti-aging</span>
+            <span class="price-dots"></span>
+            <span class="price-value">a partir de R$ 280</span>
+          </div>
+          <div class="price-row">
+            <span class="price-name">Massagem facial</span>
+            <span class="price-dots"></span>
+            <span class="price-value">R$ 120</span>
+          </div>
+        </div>
+        <a href="#contato" class="btn-primary btn-detail" id="cta-skincare">Agendar Skincare</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Salão -->
+  <section class="salon-section" id="sobre">
+    <div class="salon-inner">
+      <div class="salon-text">
+        <span class="section-label">Nosso espaço</span>
+        <h2 class="detail-title">Um ambiente<br/><em>feito para você</em></h2>
+        <p class="detail-desc">Nosso salão foi projetado para oferecer uma experiência completa de bem-estar e beleza. Cada detalhe do ambiente foi escolhido com cuidado para criar um espaço acolhedor, elegante e exclusivo.</p>
+        <div class="salon-features">
+          <div class="salon-feat">
+            <span class="feat-icon">🌸</span>
+            <span>Ambiente relaxante</span>
+          </div>
+          <div class="salon-feat">
+            <span class="feat-icon">☕</span>
+            <span>Café e chás especiais</span>
+          </div>
+          <div class="salon-feat">
+            <span class="feat-icon">🅿️</span>
+            <span>Estacionamento próprio</span>
+          </div>
+          <div class="salon-feat">
+            <span class="feat-icon">💳</span>
+            <span>Parcelamento em até 6x</span>
+          </div>
+        </div>
+      </div>
+      <div class="salon-image">
+        <img src="salon_interior.png" alt="Interior do Salão Beleza Feminina" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Contato / Agendamento Final -->
+  <section class="contact-section" id="contato">
+    <div class="contact-inner">
+      <div class="contact-badge">✦</div>
+      <span class="section-label label-center">Fale conosco</span>
+      <h2 class="contact-title">Agende sua<br/><em>visita</em></h2>
+      <p class="contact-sub">Estamos prontas para atender você com todo o carinho que você merece.<br/>Entre em contato pelos canais abaixo.</p>
+      <div class="contact-grid">
+        <div class="contact-card" id="card-phone">
+          <span class="contact-icon">📞</span>
+          <strong>Telefone</strong>
+          <a href="tel:+5511999999999">(11) 99999-9999</a>
+        </div>
+        <div class="contact-card" id="card-whatsapp">
+          <span class="contact-icon">💬</span>
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/5511999999999" target="_blank">Chamar no WhatsApp</a>
+        </div>
+        <div class="contact-card" id="card-instagram">
+          <span class="contact-icon">📸</span>
+          <strong>Instagram</strong>
+          <a href="https://instagram.com/belezafeminina" target="_blank">@belezafeminina</a>
+        </div>
+        <div class="contact-card" id="card-address">
+          <span class="contact-icon">📍</span>
+          <strong>Endereço</strong>
+          <span>Rua das Flores, 123<br/>São Paulo – SP</span>
+        </div>
+      </div>
+      <div class="hours-block">
+        <h3>Horário de funcionamento</h3>
+        <div class="hours-grid">
+          <div class="hour-item"><span>Segunda – Sexta</span><span>9h às 20h</span></div>
+          <div class="hour-item"><span>Sábado</span><span>9h às 18h</span></div>
+          <div class="hour-item"><span>Domingo</span><span>10h às 15h</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Beleza Feminina</div>
+      <p class="footer-copy">© 2026 Beleza Feminina. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
